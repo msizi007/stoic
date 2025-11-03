@@ -1,0 +1,127 @@
+[
+  {
+    "question": "1. What is a variable in Python?",
+    "choices": [
+      {
+        "choice": "A labeled box that stores data for later use.",
+        "isCorrect": true,
+        "why": "Variables are like labeled boxes that hold information you can use later."
+      },
+      {
+        "choice": "A fixed value that cannot be changed.",
+        "isCorrect": false,
+        "why": "Fixed values are constants, not variables."
+      },
+      {
+        "choice": "A Python function.",
+        "isCorrect": false,
+        "why": "A variable stores data, it is not a function."
+      },
+      {
+        "choice": "A type of loop in Python.",
+        "isCorrect": false,
+        "why": "Loops are for repeating actions, variables store data."
+      }
+    ]
+  },
+  {
+    "question": "2. What does this code do: `robot_name = \"PickerBot\"`?",
+    "choices": [
+      {
+        "choice": "It stores the text \"PickerBot\" in the variable named robot_name.",
+        "isCorrect": true,
+        "why": "This assigns the string \"PickerBot\" to the variable robot_name."
+      },
+      {
+        "choice": "It prints \"PickerBot\" to the screen.",
+        "isCorrect": false,
+        "why": "This is an assignment, not a print statement."
+      },
+      {
+        "choice": "It deletes the variable robot_name.",
+        "isCorrect": false,
+        "why": "The code creates/assigns a variable, it doesn't delete it."
+      },
+      {
+        "choice": "It converts PickerBot into a number.",
+        "isCorrect": false,
+        "why": "No conversion happens; this is storing a string."
+      }
+    ]
+  },
+  {
+    "question": "3. Which of these is a valid Python variable name?",
+    "choices": [
+      {
+        "choice": "current_load",
+        "isCorrect": true,
+        "why": "Variable names can contain letters, numbers, and underscores, but cannot start with a number."
+      },
+      {
+        "choice": "12robot",
+        "isCorrect": false,
+        "why": "Variable names cannot start with a number."
+      },
+      {
+        "choice": "robot-name",
+        "isCorrect": false,
+        "why": "Hyphens are not allowed in variable names."
+      },
+      {
+        "choice": "print",
+        "isCorrect": false,
+        "why": "Reserved words like print cannot be used as variable names."
+      }
+    ]
+  },
+  {
+    "question": "4. What type of value does `current_load = 12` store?",
+    "choices": [
+      {
+        "choice": "Integer",
+        "isCorrect": true,
+        "why": "12 is an integer, so current_load stores an int value."
+      },
+      {
+        "choice": "String",
+        "isCorrect": false,
+        "why": "12 is not quoted, so it is not a string."
+      },
+      {
+        "choice": "Boolean",
+        "isCorrect": false,
+        "why": "Boolean values are True or False, not numbers."
+      },
+      {
+        "choice": "Float",
+        "isCorrect": false,
+        "why": "Floats have decimal points, e.g., 12.0, not 12."
+      }
+    ]
+  },
+  {
+    "question": "5. How do you access the value stored in a variable?",
+    "choices": [
+      {
+        "choice": "By using the variable name in an expression or function.",
+        "isCorrect": true,
+        "why": "You use the variable name to get or manipulate its stored value."
+      },
+      {
+        "choice": "By putting the variable in quotes.",
+        "isCorrect": false,
+        "why": "Putting it in quotes makes it a string, not the value."
+      },
+      {
+        "choice": "By deleting the variable first.",
+        "isCorrect": false,
+        "why": "Deleting removes the value; it doesn't access it."
+      },
+      {
+        "choice": "By using a comment.",
+        "isCorrect": false,
+        "why": "Comments are ignored by Python and cannot access variable values."
+      }
+    ]
+  }
+]
