@@ -1,8 +1,8 @@
 // imports
 import express from "express";
 import path from "path";
-import authRouter from "./routes/authRouter.js";
-import userRouter from "./routes/userRouter.js";
+import authRouter from "./routes/authRouter";
+import userRouter from "./routes/userRouter";
 
 const app = express();
 

@@ -2,7 +2,6 @@
   functions = "src/functions"
   publish = "public"
 
-
 [[redirects]]
   from = "/auth/*"
   to = "/.netlify/functions/auth/:splat"
@@ -12,3 +11,6 @@
   from = "/users/*"
   to = "/.netlify/functions/users/:splat"
   status = 200
+
+[functions]
+  node_bundler = "esbuild"
